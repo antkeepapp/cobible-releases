@@ -7,8 +7,8 @@
   },
   "download_url": "",
   "platforms": {
-    "ios": "https://github.com/antkeepapp/cobible-releases/releases/download/v9.1.10/CoBible-v9.1.10-ios.ipa",
-    "macos": "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.0/CoBible-v10.0.0-macos.zip",
+    "ios": "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.0/CoBible-v10.0.0-ios.ipa",
+    "macos": "https://github.com/antkeepapp/cobible-releases/releases/download/v9.1.9/CoBible-v9.1.9-macos.dmg",
     "android": "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.0/CoBible-v10.0.0-android.apk",
     "windows": "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.0/CoBible-v10.0.0-windows-setup.exe"
   },
