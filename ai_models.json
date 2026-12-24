@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T00:00:00Z",
+  "updatedAt": "2026-12-24T19:31:29Z",
   "gemini": {
     "paidModels": [
       "gemini-4-neon",
@@ -8,6 +8,7 @@
       "gemini-3.1-pro-preview"
     ],
     "topFreeModels": [
+      "gemini-helium",
       "gemini-4-hydrogen",
       "gemini-3.8-flash",
       "gemini-3.6-flash"
@@ -23,7 +24,10 @@
     "thinkingModels": [
       "gemini-4-neon",
       "gemini-4-carbon",
-      "gemini-3.1-pro-preview"
+      "gemini-3.1-pro-preview",
+      "gemini-helium",
+      "gemini-4-helium",
+      "gemini-4-hydrogen"
     ],
     "noSystemInstructionPrefixes": [
       "gemma-"
@@ -40,6 +44,8 @@
     "gemini-4-neon": 1,
     "gemini-4-carbon": 2,
     "gemini-3.1-pro-preview": 5,
+    "gemini-helium": 8,
+    "gemini-4-helium": 8,
     "gemini-4-hydrogen": 10,
     "gemini-3.8-flash": 15,
     "gemini-3.7-flash": 16,
