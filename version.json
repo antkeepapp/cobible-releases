@@ -1,16 +1,16 @@
 {
-  "description": "### 🇬🇧 English\r\n- Stopped duplicate background Daily Verse AI requests when navigating chapters by narrowing `ReaderController` watches and adding single-flight deduplication in `ChapterQARepository.loadQA`.\r\n- Sped up Gemini fallback on slow networks: timeouts now cool down the hung model and switch to the next model immediately (with clearer timeout type logging), adjusted thinking-model timeout to 75s, and added `gemini-3.8-flash` and `gemini-3.6-flash` to `thinkingModels`.\r\n\r\n### 🇷🇺 Русский\r\n- Устранены дублирующиеся фоновые запросы ИИ для «Цитаты дня» при переходе по главам: сужены подписки на `ReaderController` и добавлена дедупликация параллельных вызовов в `ChapterQARepository.loadQA`.\r\n- Ускорен переход на резервные модели при таймаутах Gemini: при таймауте модель сразу уходит в cooldown без повторного ожидания на втором ключе (в логах теперь отображается тип ошибки `e.type`), таймаут размышляющих моделей настроен на 75 с, а `gemini-3.8-flash` и `gemini-3.6-flash` добавлены в `thinkingModels`.\n\n###",
-  "version": "10.0.5",
-  "descriptions": {
-    "en": "- Stopped duplicate background Daily Verse AI requests when navigating chapters by narrowing `ReaderController` watches and adding single-flight deduplication in `ChapterQARepository.loadQA`.\r\n- Sped up Gemini fallback on slow networks: timeouts now cool down the hung model and switch to the next model immediately (with clearer timeout type logging), adjusted thinking-model timeout to 75s, and added `gemini-3.8-flash` and `gemini-3.6-flash` to `thinkingModels`.",
-    "ru": "- Устранены дублирующиеся фоновые запросы ИИ для «Цитаты дня» при переходе по главам: сужены подписки на `ReaderController` и добавлена дедупликация параллельных вызовов в `ChapterQARepository.loadQA`.\r\n- Ускорен переход на резервные модели при таймаутах Gemini: при таймауте модель сразу уходит в cooldown без повторного ожидания на втором ключе (в логах теперь отображается тип ошибки `e.type`), таймаут размышляющих моделей настроен на 75 с, а `gemini-3.8-flash` и `gemini-3.6-flash` добавлены в `thinkingModels`."
-  },
-  "download_url": "",
-  "platforms": {
-    "ios": "",
-    "macos": "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.5/CoBible-v10.0.5-macos.zip",
-    "android": "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.5/CoBible-v10.0.5-android.apk",
-    "windows": "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.5/CoBible-v10.0.5-windows-setup.exe"
-  },
-  "build_date": "2026-12-27T00:45:30.1494718+05:00"
+    "description":  "### 🇬🇧 English\r\n- Stopped duplicate background Daily Verse AI requests when navigating chapters by narrowing `ReaderController` watches and adding single-flight deduplication in `ChapterQARepository.loadQA`.\r\n- Sped up Gemini fallback on slow networks: timeouts now cool down the hung model and switch to the next model immediately (with clearer timeout type logging), adjusted thinking-model timeout to 75s, and added `gemini-3.8-flash` and `gemini-3.6-flash` to `thinkingModels`.\r\n\r\n### 🇷🇺 Русский\r\n- Устранены дублирующиеся фоновые запросы ИИ для «Цитаты дня» при переходе по главам: сужены подписки на `ReaderController` и добавлена дедупликация параллельных вызовов в `ChapterQARepository.loadQA`.\r\n- Ускорен переход на резервные модели при таймаутах Gemini: при таймауте модель сразу уходит в cooldown без повторного ожидания на втором ключе (в логах теперь отображается тип ошибки `e.type`), таймаут размышляющих моделей настроен на 75 с, а `gemini-3.8-flash` и `gemini-3.6-flash` добавлены в `thinkingModels`.\n\n###",
+    "version":  "10.0.5",
+    "descriptions":  {
+                         "en":  "- Stopped duplicate background Daily Verse AI requests when navigating chapters by narrowing `ReaderController` watches and adding single-flight deduplication in `ChapterQARepository.loadQA`.\r\n- Sped up Gemini fallback on slow networks: timeouts now cool down the hung model and switch to the next model immediately (with clearer timeout type logging), adjusted thinking-model timeout to 75s, and added `gemini-3.8-flash` and `gemini-3.6-flash` to `thinkingModels`.",
+                         "ru":  "- Устранены дублирующиеся фоновые запросы ИИ для «Цитаты дня» при переходе по главам: сужены подписки на `ReaderController` и добавлена дедупликация параллельных вызовов в `ChapterQARepository.loadQA`.\r\n- Ускорен переход на резервные модели при таймаутах Gemini: при таймауте модель сразу уходит в cooldown без повторного ожидания на втором ключе (в логах теперь отображается тип ошибки `e.type`), таймаут размышляющих моделей настроен на 75 с, а `gemini-3.8-flash` и `gemini-3.6-flash` добавлены в `thinkingModels`."
+                     },
+    "download_url":  "",
+    "platforms":  {
+                      "android":  "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.5/CoBible-v10.0.5-android.apk",
+                      "windows":  "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.5/CoBible-v10.0.5-windows-setup.exe",
+                      "macos":  "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.5/CoBible-v10.0.5-macos.zip",
+                      "ios":  "https://github.com/antkeepapp/cobible-releases/releases/download/v10.0.5/CoBible-v10.0.5-ios.ipa"
+                  },
+    "build_date":  "2026-12-27T00:45:30.1494718+05:00"
 }
